@@ -1,0 +1,7 @@
+This is a sample text file.
+Created on: 2025-01-02
+
+Sample content:
+- Line 1: Hello, world!
+- Line 2: This file was created by Hermes Agent
+- Line 3: Feel free to modify or delete this file
